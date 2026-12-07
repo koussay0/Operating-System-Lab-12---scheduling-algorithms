@@ -9,9 +9,9 @@ Team roles:
 
 | Person | Part |
 |---|---|
-| A | Simulator: process struct, event-driven clock, seeded workload generator, metrics, FCFS, ready queue |
-| B | Algorithms: RR, SRTF, MLFQ (function pointer per queue) and their tests |
-| C | Experiments: arrival-rate sweep, median of repeated runs, Excel file with 3 sheets, plots |
+| Ziyad | Simulator: process struct, event-driven clock, seeded workload generator, metrics, FCFS, ready queue |
+| Fatima | Algorithms: RR, SRTF, MLFQ (function pointer per queue) and their tests |
+| Koussay | Experiments: arrival-rate sweep, median of repeated runs, Excel file with 3 sheets, plots |
 
 All times are in milliseconds.
 
